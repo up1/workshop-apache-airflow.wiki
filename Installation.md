@@ -33,4 +33,5 @@ Access to Airflow UI
 ## 2. Install with Docker
 * [Local executor](https://github.com/up1/workshop-apache-airflow/tree/main/workshop/basic-local)
 * [Celery executor](https://github.com/up1/workshop-apache-airflow/tree/main/workshop/basic-celery)
+* Database = PostgreSQL
 
