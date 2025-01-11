@@ -10,8 +10,14 @@
 * Database = SQLite
 * Python 3.12
 
+Install
 ```
 $pip install "apache-airflow==2.10.4" --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.10.4/constraints-3.12.txt"
+```
+
+Start Airflow in standalone mode
+```
+$export AIRFLOW_HOME=$(pwd)/demo01
 $airflow standalone
 ...
 standalone | Airflow is ready
