@@ -18,7 +18,7 @@ $pip install "apache-airflow==2.10.4" --constraint "https://raw.githubuserconten
 Start Airflow in standalone mode
 ```
 $export AIRFLOW_HOME=$(pwd)/demo01
-$airflow standalone
+$airflow standalone --port 8080
 ...
 standalone | Airflow is ready
 standalone | Login with username: admin  password: wZtFBCgRhxmEKcGS
