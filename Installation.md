@@ -7,6 +7,7 @@
 
 ## 1. Standalone
 * Airflow version 2.10.4
+* Database = SQLite
 * Python 3.12
 
 ```
