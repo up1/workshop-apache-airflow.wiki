@@ -40,4 +40,5 @@ Access to Airflow UI
 
 ### Reference websites
 * [Airflow Production Deployment](https://airflow.apache.org/docs/apache-airflow/stable/administration-and-deployment/production-deployment.html)
+* [Provider packages](https://airflow.apache.org/docs/apache-airflow-providers/packages-ref.html)
 
