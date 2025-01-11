@@ -5,7 +5,7 @@
 * Create basic DAG 
 
 
-## 1. Standalone
+## 1. [Standalone](https://airflow.apache.org/docs/apache-airflow/stable/start.html)
 * Airflow version 2.10.4
 * Database = SQLite
 * Python 3.12
