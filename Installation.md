@@ -11,5 +11,11 @@
 
 ```
 $pip install "apache-airflow==2.10.4" --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.10.4/constraints-3.12.txt"
+$airflow standalone
 ```
+
+Access to Airflow UI
+* http://localhost:8080
+  * user=admin
+
 
