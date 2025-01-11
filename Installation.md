@@ -29,6 +29,8 @@ standalone | Airflow Standalone is for development purposes only.
 Access to Airflow UI
 * http://localhost:8080
   * user=admin
+* Configuration file
+  * airflow.cfg
 
 ## 2. Install with Docker
 * [Local executor](https://github.com/up1/workshop-apache-airflow/tree/main/workshop/basic-local)
