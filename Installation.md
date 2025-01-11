@@ -35,3 +35,7 @@ Access to Airflow UI
 * [Celery executor](https://github.com/up1/workshop-apache-airflow/tree/main/workshop/basic-celery)
 * Database = PostgreSQL
 
+
+### Reference websites
+* [Airflow Production Deployment](https://airflow.apache.org/docs/apache-airflow/stable/administration-and-deployment/production-deployment.html)
+
