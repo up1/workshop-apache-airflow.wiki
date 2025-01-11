@@ -4,3 +4,12 @@
   * Celery Executor
 * Create basic DAG 
 
+
+## 1. Standalone
+* Airflow version 2.10.4
+* Python 3.12
+
+```
+$pip install "apache-airflow==2.10.4" --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.10.4/constraints-3.12.txt"
+```
+
