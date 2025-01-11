@@ -30,4 +30,7 @@ Access to Airflow UI
 * http://localhost:8080
   * user=admin
 
+## 2. Install with Docker
+* [Local executor](https://github.com/up1/workshop-apache-airflow/tree/main/workshop/basic-local)
+* [Celery executor](https://github.com/up1/workshop-apache-airflow/tree/main/workshop/basic-celery)
 
