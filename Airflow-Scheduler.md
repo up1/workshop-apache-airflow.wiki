@@ -42,7 +42,7 @@ with DAG(
     bash_task
 ```
 
-## Config Time zone in file `airflow.cfg`
+## Config [Time zone](https://airflow.apache.org/docs/apache-airflow/stable/authoring-and-scheduling/timezone.html) in file `airflow.cfg`
 
 ```
 dag = DAG("my_dag", start_date=pendulum.datetime(2024, 1, 1, tz="Asia/Bangkok"))
