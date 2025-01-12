@@ -3,12 +3,12 @@
 * End date
 
 ```
-from airflow import DAG
 import datetime
+from airflow import DAG
 from airflow.operators.bash import BashOperator 
  
 with DAG(
-    dag_id="daily_schedule",
+    dag_id="demo_daily_schedule",
     schedule="@daily",                
     start_date=datetime(2025, 1, 10),
     end_date=datetime(2025, 1, 15)
