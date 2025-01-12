@@ -27,11 +27,10 @@ with DAG(
     join_datasets >> train_ml_model >> deploy_ml_model
 ```
 
-## 2. Workshop :: API + Download
+## 2. DAG Workshop :: API + Download
 * Fetch data from API
   * https://jsonplaceholder.typicode.com/albums
-* Data data to database
-  * PostgreSQL
+  * Save to json file
 * Fetch and download image from API
   * https://jsonplaceholder.typicode.com/albums/1/photos
 * Save image to local disk
