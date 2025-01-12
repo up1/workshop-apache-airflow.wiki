@@ -32,6 +32,16 @@ Access to Airflow UI
 * Configuration file
   * airflow.cfg
 
+Start with separate processes
+```
+$airflow db init
+$airflow webserver --port 8080
+$airflow scheduler
+
+// Create user with Admin role
+$airflow create_user -r Admin -u new_user -e new_user@example.com -f New -l User -p my_password
+```
+
 ## 2. Install with Docker
 * [Local executor](https://github.com/up1/workshop-apache-airflow/tree/main/workshop/basic-local)
 * [Celery executor](https://github.com/up1/workshop-apache-airflow/tree/main/workshop/basic-celery)
