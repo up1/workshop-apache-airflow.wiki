@@ -41,3 +41,5 @@ with DAG(
 
     bash_task
 ```
+
+## Config Time zone in file `airflow.cfg`
