@@ -43,3 +43,7 @@ with DAG(
 ```
 
 ## Config Time zone in file `airflow.cfg`
+
+```
+dag = DAG("my_dag", start_date=pendulum.datetime(2024, 1, 1, tz="Asia/Bangkok"))
+```
