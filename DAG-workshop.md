@@ -1,6 +1,6 @@
 # Workshop
 
-## Simple tasks and dependencies
+## 1. Simple tasks and dependencies
 ```
 import pendulum
 from airflow import DAG
@@ -27,7 +27,7 @@ with DAG(
     join_datasets >> train_ml_model >> deploy_ml_model
 ```
 
-## Workshop
+## 2. Workshop :: API + Download
 * Fetch data from API
   * https://jsonplaceholder.typicode.com/albums
 * Data data to database
