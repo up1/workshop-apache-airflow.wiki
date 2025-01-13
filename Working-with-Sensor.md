@@ -56,7 +56,18 @@ def partner():
 dag = partner()
 ```
 
-### 2. Create file `sql/check.sql`
+### 2. Create connection in Airflow UI
+* conn_id='postgres' ?
+* Go to menu `Admin -> Connection`
+  * Connection id = postgres
+  * Connection Type = Postgres
+  * Host = postgres
+  * Database = airflow
+  * User = airflow
+  * Password = airflow
+  * Port = 5432
+
+### 3. Create file `sql/check.sql`
 ```
 SELECT processed FROM partners WHERE name=%(name)s AND execution_date='{{ ds }}'
 ```
