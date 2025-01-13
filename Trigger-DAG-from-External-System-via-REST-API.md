@@ -55,3 +55,43 @@ Run code
 ```
 $node demo.js
 ```
+
+## 3. Postman's Collection
+```
+{
+	"info": {
+		"_postman_id": "71eb057f-bab7-4b28-91f9-a7dc91f1cd7f",
+		"name": "airflow-api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "1453931",
+		"_collection_link": "https://red-firefly-245852.postman.co/workspace/demo02~cc40cde2-3061-4770-b952-5ef75179acce/collection/1453931-71eb057f-bab7-4b28-91f9-a7dc91f1cd7f?action=share&source=collection_link&creator=1453931"
+	},
+	"item": [
+		{
+			"name": "Run Dag",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"password": "airflow",
+						"username": "airflow"
+					}
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"conf\": {\n        \"param1\": \"External API\",\n        \"param2\": \"From postman\"\n    }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:8080/api/v1/dags/trigger_dag_with_params_v2/dagRuns"
+			},
+			"response": []
+		}
+	]
+}
+```
