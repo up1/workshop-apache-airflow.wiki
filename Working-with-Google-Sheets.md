@@ -1,4 +1,4 @@
-# Working with Google Spreadsheet
+# Working with Google Sheets
 
 ## 1. Enable API in Google Cloud Console
 * Google Drive API
