@@ -94,4 +94,5 @@ with DAG(
 
 
 ### Reference
+* [Airflow google cloud](https://airflow.apache.org/docs/apache-airflow-providers-google/stable/connections/gcp.html)
 * https://medium.com/@camila-marquess/gspread-in-airflow-3728abe4b617
