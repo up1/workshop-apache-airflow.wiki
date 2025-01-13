@@ -3,7 +3,7 @@
 
 ## Example with PostgreSQL Sensor
 
-### 1. File `demo-sql-sensor.py`
+### 1. Create first DAG file `demo-sql-sensor.py`
 ```
 from airflow.decorators import task, dag
 from airflow.sensors.sql import SqlSensor
