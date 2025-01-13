@@ -72,7 +72,7 @@ dag = partner()
 SELECT processed FROM partners WHERE name=%(name)s AND execution_date='{{ ds }}'
 ```
 
-### 4. Create DAG file to create and insert data for test
+### 4. Create second DAG file to create and insert data for test
 
 File `demo-sql-insert.py`
 ```
